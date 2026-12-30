@@ -1,0 +1,2 @@
+﻿unique_id,cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blackout_type,blackout_start,blackout_end,description
+1,,AAA_TEST_1234,Host : Reporting no data,*,*,*,*,*,*,*,*,*,Single,12:00,13:00,Testing blackout by giving Single blackout type

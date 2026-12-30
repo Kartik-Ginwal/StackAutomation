@@ -1,0 +1,5 @@
+﻿cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blacklist_alerts,blacklist_tier3,blacklist_dashboard
+,AAA_TEST : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Reporting no data,*,*,*,*,*,*,*,*,*,0,1,0
+,AAAMB2_TEST : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Executions Per Sec,*,*,*,*,*,*,*,*,*,0,0,1
+,TEST_SYDACNSPKPD : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Executions Per Sec,*,*,*,*,*,*,*,*,*,1,0,0
+,平仮名 : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Reporting no data,*,*,*,*,*,*,*,*,*,0,0,0

@@ -1,0 +1,2 @@
+﻿cid,reference_name,metric_label,instance,key,contract_type,system,sub_system,environment,type,description,ip_address,contact,owner,fqdn_public,fqdn_private,ip_address_public,ip_address_private,
+,test_host1,test_metric,test_instance,TEST_DEFAULT,default_tenant,test_sap,test_ec,test_prod,test_database,testing,1.1.1.1,devteam,stack,test_public,test_private,2.2.2.2,3.3.3.3,

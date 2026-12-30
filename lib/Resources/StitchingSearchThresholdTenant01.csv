@@ -1,0 +1,2 @@
+﻿cid,app_context,reference_name,instance,metric_label,key,contract_type,system,sub_system,environment,type,contact,owner,manual_threshold1,manual_threshold2,manual_threshold3,manual_threshold4,use_manual_threshold
+*,*,*,_Total,Processor : CPU Average 15, AAA_TESTMB23,*,*,*,*,*,*,*,-4,-3,-2,-1,1

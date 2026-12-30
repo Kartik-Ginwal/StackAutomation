@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="2" name="Test" parallel="none">
+    <classes>
+      
+       <class name="com.mywizardaiops.stack.test.INFRA360NPSInterfaceOverview"/>
+       <class name="com.mywizardaiops.stack.test.INFRA360NPSInterfaceClusterOverview"/>
+       <class name="com.mywizardaiops.stack.test.INFRA360NPSComponentOverview"/>
+       <class name="com.mywizardaiops.stack.test.INFRA360NPSComponentClusterOverview"/>
+       <class name="com.mywizardaiops.stack.test.Infra360NPSHealthCheck"/>
+       
+     
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

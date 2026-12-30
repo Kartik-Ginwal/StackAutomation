@@ -1,0 +1,6 @@
+﻿unique_id,cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blackout_type,blackout_start,blackout_end,description
+1,,AAA_TEST : AUDITD,Service : Service Status,*,*,*,*,*,*,*,*,*,Single,12345,56778,N/A
+2,,AAAMB2_TEST : W3SVC,Service : Reporting no data,*,*,*,*,*,*,*,*,*,Daily,111:99,123:00:00,N/A
+3,,TEST_SYDACNSPKPD : SPLUNKFORWARDER,Service : Service Status,*,*,*,*,*,*,*,*,*,Mondaystue,111:99,123:00:00,N/A
+4,,平仮名 : SPLUNKFORWARDER,Service : Service Status,*,*,*,*,*,*,*,*,*,Monthly-289,111:99,123:00:00,N/A
+5,,AAAMB2_TEST : W3SVC,Service : Service Status,*,*,*,*,*,*,*,*,*,Yearly-39-27,111:99,123:00:00,N/A

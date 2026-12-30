@@ -1,0 +1,5 @@
+﻿cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blacklist_alerts,blacklist_tier3,blacklist_dashboard
+, AAA_TEST,SQLServer : Reporting no data,*,*,*,*,*,*,*,*,*,0,1,0
+, AAAMB2_TEST,SQLServer:General Statistics : Processes blocked,*,*,*,*,*,*,*,*,*,0,0,1
+,TEST_SYDACNSPKPD,SQLServer:General Statistics : Processes blocked,*,*,*,*,*,*,*,*,*,1,0,0
+,平仮名,SQLServer : Reporting no data,*,*,*,*,*,*,*,*,*,0,0,0

@@ -1,0 +1,2 @@
+﻿cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blacklist_alerts,blacklist_tier3,blacklist_dashboard
+,TEST_DEFAULT,Processor : CPU Average 15,*,*,*,*,*,*,*,*,*,1,0,0

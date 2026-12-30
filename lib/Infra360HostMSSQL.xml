@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="2" name="Test" parallel="none">
+    <classes>
+      
+      <class name="com.mywizardaiops.stack.test.Infra360HostMSSQLDBOverview"/>
+       <class name="com.mywizardaiops.stack.test.Infra360HostMSSQLDBClusterOverview"/>
+       <class name="com.mywizardaiops.stack.test.Infra360HostMSSQLDBHealthCheck"/>
+       
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,6 @@
+﻿unique_id,cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blackout_type,blackout_start,blackout_end,description
+1,,AAA_TEST : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Reporting no data,*,*,*,*,*,*,*,*,*,Single,8:05,16:12,N/A
+2,,AAAMB2_TEST : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Executions Per Sec,*,*,*,*,*,*,*,*,*,Daily,11:15,17:15,N/A
+3,,TEST_SYDACNSPKPD : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Reporting no data,*,*,*,*,*,*,*,*,*,Monday,15:17,16:17,N/A
+4,,平仮名 : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Reporting no data,*,*,*,*,*,*,*,*,*,Monthly-28,8:17,11:17,N/A
+5,,AAAMB2_TEST : EPSLRPRD : EPSLRPRD3,Oracle:DB-General : Reporting no data,*,*,*,*,*,*,*,*,*,Yearly-9-27,10:17,13:17,N/A

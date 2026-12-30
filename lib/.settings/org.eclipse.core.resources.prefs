@@ -1,0 +1,6 @@
+eclipse.preferences.version=1
+encoding//src/test/java/com/mywizardaiops/stack/test/Infra360HostBlacklist.java=UTF-8
+encoding//src/test/java/com/mywizardaiops/stack/test/Infra360HostBlackout.java=UTF-8
+encoding//src/test/java/com/mywizardaiops/stack/test/Infra360HostKvStoreValidation.java=UTF-8
+encoding//src/test/java/com/mywizardaiops/stack/test/Infra360HostManualThreshold.java=UTF-8
+encoding//src/test/java/com/mywizardaiops/stack/test/Infra360HostTopologyTechnicalDetailsMapping.java=UTF-8

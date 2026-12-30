@@ -1,0 +1,5 @@
+﻿cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blacklist_alerts,blacklist_tier3,blacklist_dashboard
+,AAA_TEST : AUDITD,Service : Service Status,*,*,*,*,*,*,*,*,*,0,1,0
+,AAAMB2_TEST : W3SVC,Service : Reporting no data,*,*,*,*,*,*,*,*,*,0,0,1
+,TEST_SYDACNSPKPD : SPLUNKFORWARDER,Service : Reporting no data,*,*,*,*,*,*,*,*,*,1,0,0
+,平仮名 : SPLUNKFORWARDER,Service : Service Status,*,*,*,*,*,*,*,*,*,0,0,0

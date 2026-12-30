@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="2" name="Test" parallel="none">
+		<classes>
+			
+			<class name="com.mywizardaiops.stack.test.Infra360HostClusterOverview" />
+			<class name="com.mywizardaiops.stack.test.Infra360HostOverview" />
+			<class name="com.mywizardaiops.stack.test.Infra360HOSTHealthCheck" />
+			<class name="com.mywizardaiops.stack.test.INFRA360HostInvestigation" />
+			<class name="com.mywizardaiops.stack.test.Infra360HostTier1Investigation" />
+			<class name="com.mywizardaiops.stack.test.Infra360HostMultipleInvestigation" />
+			
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="2" name="Test" parallel="none">
+    <classes>
+      
+       <class name="com.mywizardaiops.stack.test.Report360URLOverallStatusAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.Report360SystemSystemUpTimeAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.Report360OverallStatusAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.Report360ICMPOverallStatusAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.Report360HostReportingNodataAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.Report360HostOverallStatusAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.Report360HostHostStateAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.Report360GCPComputeInstanceAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.Report360AzureOverallStatusAvailabilityV1"/>
+       <class name="com.mywizardaiops.stack.test.REPORT360AWSEC2InstanceUptimeAvailabilityV1"/>
+       
+       
+     
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

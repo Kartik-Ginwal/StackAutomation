@@ -1,0 +1,6 @@
+﻿unique_id,cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blackout_type,blackout_start,blackout_end,description
+1,,AAA_TEST,Host : Reporting no data,*,*,*,*,*,*,*,*,*,Single,12345,56778,N/A
+2,,AAAMB2_TEST,Processor : CPU Average 15,*,*,*,*,*,*,*,*,*,Daily,111:99,123:00,N/A
+3,,TEST_SYDACNSPKPD,Host : Reporting no data,*,*,*,*,*,*,*,*,*,Mondaystue,111:99,123:00,N/A
+4,,平仮名,Host : Reporting no data,*,*,*,*,*,*,*,*,*,Monthly-289,111:99,123:00,N/A
+5,,AAAMB2_TEST,Host : Reporting no data,*,*,*,*,*,*,*,*,*,Yearly-39-27,111:99,123:00,N/A

@@ -1,0 +1,6 @@
+﻿unique_id,cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type,contact,owner,blackout_type,blackout_start,blackout_end,description
+1,,AAA_TEST,SQLServer : Reporting no data,*,*,*,*,*,*,*,*,*,Single,12345,56778,N/A
+2,,AAAMB2_TEST,SQLServer:General Statistics : Processes blocked,*,*,*,*,*,*,*,*,*,Daily,111:99,123:00:00,N/A
+3,,TEST_SYDACNSPKPD,SQLServer : Reporting no data,*,*,*,*,*,*,*,*,*,Mondaystue,111:99,123:00:00,N/A
+4,,平仮名,SQLServer : Reporting no data,*,*,*,*,*,*,*,*,*,Monthly-289,111:99,123:00:00,N/A
+5,,AAAMB2_TEST,SQLServer : Reporting no data,*,*,*,*,*,*,*,*,*,Yearly-39-27,111:99,123:00:00,N/A

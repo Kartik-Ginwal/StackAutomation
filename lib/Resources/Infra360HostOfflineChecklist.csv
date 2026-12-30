@@ -1,0 +1,5 @@
+﻿key,metric_label,instance,show_offline_flag
+ AAA_TEST,Host : Reporting no data,*,1
+NEW_TEST_1,Host : Reporting no data,*,1
+ AAAMB2_TEST,Host : Reporting no data,*,0
+NEW_TEST_2,Host : Reporting no data,*,0

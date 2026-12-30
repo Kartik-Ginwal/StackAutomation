@@ -1,0 +1,2 @@
+﻿unique_id,cid,key,metric_label,instance,reference_name,contract_type,system,sub_system,environment,type
+Tenant02,All Tenant02 Server Group,layer2_mapping,applog360,*,*,1,1,0,App Log EC,Alert Storm
